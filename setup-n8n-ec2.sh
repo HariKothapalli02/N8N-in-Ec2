@@ -10,13 +10,13 @@ set -euo pipefail
 #   ./setup-n8n-ec2.sh
 #
 # Optional overrides:
-#   DOMAIN=n8n.harikothapalli.space TIMEZONE=Asia/Kolkata SSL_EMAIL=you@example.com ./setup-n8n-ec2.sh
+#   DOMAIN=n8n.harikothapalli.space TIMEZONE=Asia/Kolkata SSL_EMAIL=harikothapalli555@gmail.com ./setup-n8n-ec2.sh
 # ==============================================================================
 
 DOMAIN="${DOMAIN:-n8n.harikothapalli.space}"
 N8N_PORT="${N8N_PORT:-5678}"
-TIMEZONE="${TIMEZONE:-UTC}"
-SSL_EMAIL="${SSL_EMAIL:-}"
+TIMEZONE="${TIMEZONE:-Asia/Kolkata}"
+SSL_EMAIL="${SSL_EMAIL:-harikothapalli555@gmail.com}"
 ENABLE_SWAP="${ENABLE_SWAP:-true}"
 ENABLE_UFW="${ENABLE_UFW:-true}"
 
